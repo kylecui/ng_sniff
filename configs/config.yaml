@@ -1,0 +1,36 @@
+interfaces:
+  - name: eth0
+    enabled: true
+    capture_broadcast: true
+    capture_multicast: false
+    arp_reply: true
+    xsk_queue: 0
+
+guards:
+  static:
+    - ip: 172.31.109.210
+      vlan: 0
+    - ip: 172.31.109.211
+      vlan: 0
+    - ip: 172.31.109.212
+      vlan: 0
+
+whitelist:
+  - mac: "00:00:00:00:00:00"
+
+storage:
+  postgresql:
+    enabled: false
+    dsn: "postgres://honeypot:password@localhost:5432/honeypot?sslmode=disable"
+  syslog:
+    enabled: false
+    address: "127.0.0.1:514"
+    facility: local0
+
+cloud:
+  enabled: false
+  endpoint: ""
+  mtls:
+    cert: ""
+    key: ""
+    ca: ""

@@ -1,0 +1,75 @@
+# Binaries
+bin/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Go build artifacts
+*.test
+*.out
+go.work
+go.work.sum
+
+# BPF generated files
+internal/bpf/*_bpfel.go
+internal/bpf/*_bpfeb.go
+internal/bpf/*_bpfel.o
+internal/bpf/*_bpfeb.o
+
+# BPF compiled objects
+bpf/*.o
+
+# vmlinux.h is large and machine-specific
+# Uncomment if you want to exclude it (can be regenerated with `make vmlinux`)
+# bpf/vmlinux.h
+
+# IDE and editor files
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.*.swp
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Test coverage
+coverage.out
+coverage.html
+*.coverprofile
+
+# Debug files
+*.log
+*.pid
+
+# Local configuration (may contain secrets)
+configs/config.local.yaml
+configs/*.local.yaml
+*.env
+.env
+.env.*
+
+# Credentials and secrets
+*.pem
+*.key
+*.crt
+*.p12
+credentials/
+secrets/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Vendor directory (uncomment if you vendor dependencies)
+# vendor/
